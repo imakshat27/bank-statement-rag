@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# Uploaded PDFs
+data/uploads/
+
+# Chroma / Vector DB
+chroma_db/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment Variables
+.env.local
+.env.production
+
+# Temporary files
+tmp/
+temp/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Coverage / testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Ollama cache (optional)
+ollama_models/
+
+# SQLite databases
+*.db
+*.sqlite3
